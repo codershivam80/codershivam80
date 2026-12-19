@@ -6,21 +6,21 @@ I am a third-year B.Tech student with an interest in Artificial Intelligence and
 
 I believe in learning by doing and continuously working on improving my knowledge through practice and real-world applications.
 
-Areas of Interest
+Areas of Interest-
 
-Artificial Intelligence and Machine Learning
+- Artificial Intelligence and Machine Learning
 
-Python Programming
+- Python Programming
 
-Data Science and Data Analysis
+- Data Science and Data Analysis
 
-Deep Learning
+- Deep Learning
 
-Problem Solving
+- Problem Solving
 
-Software Development
+- Software Development
 
-Technical Skills
+- Technical Skills
 
 Programming Languages: Python, C++
 
